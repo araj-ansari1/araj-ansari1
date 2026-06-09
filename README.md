@@ -18,6 +18,9 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=araj-ansari1&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
+### Contribution Graphh
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=araj-ansari1&theme=react-dark&hide_border=true&area=true)
+
 ---
 [![](https://visitcount.itsvg.in/api?id=araj-ansari1&icon=0&color=0)](https://visitcount.itsvg.in)
 
