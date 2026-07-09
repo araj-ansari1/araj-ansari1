@@ -1,5 +1,5 @@
 # 💫 About Me:
-👯 I’m looking to collaborate on Frontend Projects<br>🌱 I’m currently learning Javasript 
+👯 I’m looking to collaborate on Frontend Projects<br>🌱 I’m currently learning Javasript , React and Java Language 
 
 
 ## 🌐 Socials:
